@@ -7,3 +7,5 @@ No spikes or pillars have been added yet and teleportation is still missing curr
 ![Screenshot (99)](https://user-images.githubusercontent.com/92768014/156270135-0fbf88dc-da1b-4469-8fa6-05ac751a481d.png)
 ![Screenshot (100)](https://user-images.githubusercontent.com/92768014/156270140-cdc8dfb0-a494-493b-a7cd-e36aae48f555.png)
 .
+
+[Tower of Bal'Ho'Dam](https://youtu.be/V9czYELtZiM)
