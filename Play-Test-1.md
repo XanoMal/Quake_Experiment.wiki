@@ -1,4 +1,4 @@
-#Review of Playtesters
+# Review of Playtesters
 
 I had selected 4 playtesters for the first draft of my greyboxed level: Tower of Bal'Ho'Man.
 
@@ -8,7 +8,7 @@ Below are some of their judgements. The most notable issue found was the space b
 ![Review1](https://user-images.githubusercontent.com/92768014/157346599-67990de7-0143-475d-9d57-fe2d619fd0d5.PNG)
 
 
-##Necessary changes
+## Necessary changes
 
 Will slightly design the map, add some more diversified floors and walls. Attempted but failed so far with Teleporters
 Check below for the first level update.
