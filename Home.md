@@ -2,7 +2,7 @@
 
 
 ## Overview and Theme
-##The name of the map is: Tower of Bal'Ho'Dam.
+## The name of the map is: Tower of Bal'Ho'Dam.
 This is a 2-4 deathmatch multiplayer map with TrenchBroom and Quake
 
 The first step I took in deciding upon the theme was a reflection of my own interests. I personally enjoy games like Doom (2016) & Doom Eternal and I wanted to pay homage to some of the original quake style. 
